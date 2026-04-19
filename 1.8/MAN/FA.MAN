@@ -1,4 +1,4 @@
-Fast Assembler 1.8 31-08-2024
+Fast Assembler 1.8 28-03-2026
 =============================
 
 Purpose
@@ -27,23 +27,23 @@ The default extensions (ext) are .ASM and .OBJ. The default obj is src.
 
   Y - writes symbol table to file obj.SYM
 
-  Q - quite, no progress output for line number processing
+  Q - quiet, no progress output for line number processing
 
 Remarks
 -------
 
 label - it's a label,
 
-text  - is a text expression given in quotation marks ('or ")
+text  - is a text expression given in quotation marks (' or ")
 
 Note: to get the character of the quotation marks inside a quotation you have
       to use it twice e.g., 'Windows ''95'
 
 Comment lines start with * or ;.
 
-If an opcode has besides other addressing modes the implied accumulator mode
+If an opcode has, besides other addressing modes, the implied accumulator mode
 then the character @ must be used for implied accumulator addressing, e.g.:
-        ASL @ 
+        ASL @
 
 expressions:
 b - one byte
@@ -51,7 +51,7 @@ a - maximum of two bytes
 e - maximum of three bytes
 f - maximum of four bytes
 
-In expressions, numbers can be given in following number systems:
+In expressions, numbers can be given in the following number systems:
 - binary preceded by % e.g. %101
 - hexadecimal preceded by $ e.g. $FDAACDE
 - decimal e.g. 23454
@@ -61,21 +61,21 @@ Numbers can be 4 bytes signed.
 
 Character expressions always have a length of 1 byte and the value of the
 first character, e.g.:
-'A' and 'ABC' both results A.
+'A' and 'ABC' both result in A.
 
 Additionally, you can use the following operators within expressions:
   & - operator AND
   | - operator ORA
   ^ - operator EOR
   * - multiplication
-  / - dividing
+  / - division
   + - addition
   - - subtraction
 
 FA correctly recognizes the sequence of operations according to the above
 priorities (e.g. AND always first, minus last). The operations are performed
 on 4 byte numbers. The maximum number of operators is limited to 32 per
-expression. You can change the order by using square brackets, e.g .:
+expression. You can change the order by using square brackets, e.g.:
   [[4+5]*[256/21]]&$FF
 
 There are two more special characters: * and !. They indicate the current
@@ -103,7 +103,7 @@ assembly option, the individual bits have the following meaning:
      - others DOS header.
 
 ORG a
-sets new program address and generating the file header set by OPT (DOS by
+sets new program address and generates the file header set by OPT (DOS by
 default)
 
 ICL next_src[.ext]
@@ -160,7 +160,7 @@ BLK P[adding] a v
 Block without header, program counter is set to a, and the space between old
 and new program counter is filled with bytes of value v. This kind of block
 can be used to compile ROM files. If the old program counter is higher than
-the new program counter a then an error is thrwon
+the new program counter a then an error is thrown
 (Program counter overflow - 243/$F3)
 
 BLK D[os]
@@ -168,7 +168,7 @@ DOS block with the $FFFF header or without if the previous block was of the
 same kind, program counter is set to a
 
 BLK S[parta] a
-Sparta block with fix loading address with header $FFFA, program counter is
+Sparta block with fixed loading address with header $FFFA, program counter is
 set to a
 
 BLK R[eloc] M[ain]|E[xtended]
@@ -235,7 +235,7 @@ Text expression error, no closing quotation mark or empty phrase.
 Illegal symbol - 230($E6)
 Illegal character in line.
 
-Branch to far - 231($E7)
+Branch too far - 231($E7)
 The relative jump is beyond the range of +127 and -128 bytes.
 
 Improper type - 232($E8)
@@ -245,7 +245,7 @@ Label missing - 233($E9)
 Missing label, EQU and SMB pseudo commands must always be preceded by a label.
 
 Expression expected - 234($EA)
-Expected expression, after a numerical an expression must follow.
+Expected expression, after a numerical value an expression must follow.
 
 Too many blocks - 235($EB)
 Too many blocks, the total number of blocks cannot exceed 256 and the number
@@ -262,7 +262,7 @@ Wrong type of block, e.g. UPDATE NEW block cannot follow DOS block.
 Overflow or invalid symbol - 238($EE)
 The expression is too large or contains an invalid symbol.
 
-Parenthesis not balanced - 239($EF)
+Parentheses not balanced - 239($EF)
 Missing parentheses.
 
 Too many operations - 240($F0)
@@ -273,7 +273,7 @@ Unexpected symbol, symbols cannot be used in blocks other than SPARTA or
 RELOC and in block definitions.
 
 Internal error - 242($F2)
-Internal error, please drop an email with instruction to reproduce
+Internal error, please drop an email with instructions to reproduce
 at holgerjanz@abbuc.social
 
 Program counter overflow - 243($F3)
@@ -283,9 +283,8 @@ DOS error - 244($F4)
 Error at DOS operation, see the following DOS error message
 
 Truncated line - 245($F5)
-A line of the source is longer than 255 characters or no end of line in last
-line of the source.
-
+A line of the source is longer than 255 characters or no end of line in the
+last line of the source.
 
 Note
 ----
