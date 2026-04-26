@@ -38,7 +38,7 @@ The current version is 1.8 28-03-2026 and it works with all versions of SpartaDO
 
 - add option /E to convert error message to DOS error if compile fails, for better use in batch processing
 
-- add option /Q for quite mode without line progress output, for better use if console output is redirected e.g. file
+- add option /Q for quiet mode without line progress output, for better use if console output is redirected e.g. file
 
 - remove option /B
 
