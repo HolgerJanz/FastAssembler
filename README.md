@@ -4,6 +4,15 @@ Assembler for SpartaDOS X and BW-DOS (1.4 or higher) on Atari 8bit
 
 The current version is 1.8 28-03-2026 and it works with all versions of SpartaDOS X and with BW-DOS at least version 1.4. It is part of the [SpartaDOS X Add-ons](http://sdx.atari8.info/index.php?show=en_addons).
 
+Hardcover book is available:
+
+Fast Assembler 1.8 - Manual and Reference\
+Holger Janz\
+ISBN-10: 3565420022\
+ISBN-13: 978-3565420025\
+[Epubli](https://www.epubli.com/shop/fast-assembler-1-8-9783565420025)\
+[Amazon](https://amzn.eu/d/07xVvYsU)
+
 ## Projects Using Fast Assembler
 
 - [BW-DOS](https://github.com/HolgerJanz/BW-DOS) - SpartaDOS 3 compatible DOS
