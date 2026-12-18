@@ -423,7 +423,7 @@ prUsage jsr PRINTF
         dta b($9B)
         dta c' Y  : write symbole table'
         dta b($9B)
-        dta c' Q  : quite, no line progress messages'
+        dta c' Q  : quiet, no line progress messages'
         dta b($9B,$00)
         rts
 
